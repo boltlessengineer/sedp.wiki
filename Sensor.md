@@ -12,6 +12,10 @@
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 
+# 사진
+
+![sensor1](https://i.imgur.com/iOi7HE8.jpeg)
+
 # 코드
 
 [TODO] 코드 추가
