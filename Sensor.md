@@ -14,7 +14,11 @@
 
 # 사진
 
-![sensor1](https://i.imgur.com/iOi7HE8.jpeg)
+![sensor_v1](https://i.imgur.com/iOi7HE8.jpeg)
+
+# 회로도
+
+![circuito_v1](https://i.imgur.com/gxwssub.png)
 
 # 코드
 
