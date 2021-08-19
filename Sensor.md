@@ -1,0 +1,16 @@
+# 개요
+
+화장실 등의 장소에 직접 설치되는 nodeMCU 흡연 감지 센서에 대해 다룹니다.\
+이 센서는 MQTT 클라이언트이기도 합니다.
+
+## 경로
+
+`/sensor` 폴더를 기준으로 작업합니다.
+
+# 개발 언어
+
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+
+# 코드
+
+[TODO] 코드 추가
